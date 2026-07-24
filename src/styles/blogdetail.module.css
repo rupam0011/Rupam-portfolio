@@ -1,0 +1,359 @@
+.blog_container {
+    background: #121212;
+    min-height: 100vh;
+}
+
+/* ── Back link ── */
+.blog_container .blog_body .back_link {
+    color: white;
+    font-size: 16px;
+    opacity: 0.7;
+    font-weight: lighter;
+    transition: all 0.3s ease;
+}
+
+.blog_container .blog_body .back_link:hover {
+    opacity: 1;
+    transform: translateX(-10px);
+}
+
+/* ── Header ── */
+.blog_header {
+    margin-top: 50px;
+}
+
+.blog_meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.blog_platform {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #7b8cff;
+    background: rgba(123, 140, 255, 0.1);
+    padding: 4px 12px;
+    border-radius: 4px;
+}
+
+.blog_date {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.35);
+}
+
+.blog_title {
+    color: white;
+    font-weight: 600;
+    font-size: 2.6rem;
+    line-height: 1.25;
+    margin-bottom: 16px;
+}
+
+.blog_desc {
+    color: rgba(255, 255, 255, 0.55) !important;
+    font-size: 16px !important;
+    line-height: 1.7 !important;
+}
+/* ── Hero banner ── */
+.blog_hero {
+    width: 100%;
+    margin-top: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.blog_hero img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* ── Tech tags ── */
+.blog_tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.blog_tag {
+    font-size: 13px;
+    padding: 6px 14px;
+    border: 1px solid #e2e2e25d;
+    border-radius: 5px;
+    color: white;
+    opacity: 0.75;
+    transition: opacity 0.2s;
+}
+
+.blog_tag:hover {
+    opacity: 1;
+}
+
+/* ── Divider ── */
+.blog_divider {
+    width: 100%;
+    height: 1px;
+    background: #2b2b2b;
+    margin: 40px 0;
+}
+
+/* ── Sections ── */
+.blog_section {
+    margin-bottom: 40px;
+}
+
+.section_title {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #2b2b2b;
+}
+
+.section_text {
+    color: rgba(255, 255, 255, 0.65) !important;
+    font-size: 15px !important;
+    line-height: 1.8 !important;
+    text-align: justify;
+}
+
+/* ── Architecture list ── */
+.arch_list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.arch_item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px;
+    border: 1px solid #2b2b2b;
+    border-radius: 10px;
+    transition: background 0.25s;
+}
+
+.arch_item:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.arch_icon {
+    font-size: 1.4rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.arch_name {
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.arch_desc {
+    color: rgba(255, 255, 255, 0.5) !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+}
+
+/* ── Prerequisites ── */
+.prereq_list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.prereq_item {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 15px;
+    padding: 10px 16px;
+    border-left: 3px solid #7b8cff;
+    margin-bottom: 8px;
+    background: rgba(123, 140, 255, 0.04);
+    border-radius: 0 6px 6px 0;
+}
+
+/* ── Usage steps ── */
+.steps_list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.step_item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.step_number {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #7b8cff 0%, #5b6abf 100%);
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    margin-top: 2px;
+}
+
+.step_text {
+    color: rgba(255, 255, 255, 0.65) !important;
+    font-size: 15px !important;
+    line-height: 1.7 !important;
+}
+
+.step_content {
+    flex: 1;
+    min-width: 0;
+}
+
+.step_heading {
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.code_block {
+    margin-top: 14px;
+    padding: 18px 20px;
+    background: #0d0d0d;
+    border: 1px solid #2b2b2b;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-family: 'Geist Mono', 'Fira Code', 'Consolas', monospace;
+    font-size: 13px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.7);
+    white-space: pre;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* ── Data schema table ── */
+.schema_table {
+    border: 1px solid #2b2b2b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.schema_header {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    padding: 12px 20px;
+    background: rgba(255, 255, 255, 0.04);
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.schema_row {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    padding: 14px 20px;
+    border-top: 1px solid #2b2b2b;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.schema_row:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.schema_field {
+    color: #7b8cff;
+    font-size: 14px;
+    font-family: 'Geist Mono', monospace;
+    background: rgba(123, 140, 255, 0.08);
+    padding: 3px 8px;
+    border-radius: 4px;
+    width: fit-content;
+}
+
+.schema_desc {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 14px;
+}
+
+/* ── Responsive ── */
+
+@media screen and (max-width: 1024px) {
+    .blog_landing .blog_body {
+        width: 60% !important;
+        padding-top: 50px !important;
+    }
+
+    .blog_title {
+        font-size: 2.2rem;
+    }
+
+    .schema_header,
+    .schema_row {
+        grid-template-columns: 150px 1fr;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .blog_landing .blog_body {
+        width: 70% !important;
+        padding-top: 50px !important;
+    }
+
+    .blog_title {
+        font-size: 2rem;
+    }
+
+    .schema_header,
+    .schema_row {
+        grid-template-columns: 130px 1fr;
+        padding: 10px 14px;
+    }
+}
+
+@media screen and (max-device-width: 480px) {
+    .blog_container .blog_body {
+        width: 92% !important;
+        padding-top: 30px !important;
+    }
+
+    .blog_title {
+        font-size: 1.7rem;
+    }
+
+    .blog_desc {
+        font-size: 14px !important;
+    }
+
+    .arch_item {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .step_item {
+        gap: 12px;
+    }
+
+    .schema_header,
+    .schema_row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .schema_header span:first-child {
+        display: none;
+    }
+}

@@ -5,6 +5,7 @@ import { Avatar, Box, List, ListItem, ListItemAvatar, ListItemText, Typography }
 import ExploreOutlinedIcon from '@mui/icons-material/ExploreOutlined';
 import NearMeOutlinedIcon from '@mui/icons-material/NearMeOutlined';
 import CodeOffOutlinedIcon from '@mui/icons-material/CodeOffOutlined';
+import ArticleOutlinedIcon from '@mui/icons-material/ArticleOutlined';
 import FolderSharedOutlinedIcon from '@mui/icons-material/FolderSharedOutlined';
 import ContactPhoneOutlinedIcon from '@mui/icons-material/ContactPhoneOutlined';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
@@ -58,6 +59,7 @@ const Sidebar = ({ setOpen }) => {
                         { id: '/', icon: <ExploreOutlinedIcon />, text: "Explore" },
                         { id: '/projects', icon: <NearMeOutlinedIcon />, text: "Work" },
                         { id: '/stack', icon: <CodeOffOutlinedIcon />, text: "Tech Stack" },
+                        { id: '/writings', icon: <ArticleOutlinedIcon />, text: "Blog" },
                     ].map(({ id, icon, text }) => (
                         <ListItem
                             key={id}
